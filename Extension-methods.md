@@ -46,6 +46,7 @@ These ones are pretty self-explanatory, so here they are.
 - IsAnyEqual() => If any color in an array matches the target color.
 - IsEqual() => Returns true if both colors are the same.
 - SetIntertwinedColor() => Returns a mix of the two colors.
+- IsIndexNull() => Returns true if array is null, index is out of range of array specified, or element of array specified is null.
 
 ## Other general methods
 These ones are pretty self-explanatory, so here they are.
